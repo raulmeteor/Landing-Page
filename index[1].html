@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northline — Clothing, Footwear &amp; Accessories</title>
+<meta name="description" content="Explore Northline’s winter edit of brushed knits, clean silhouettes and everyday accessories.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%234b202b'/%3E%3Ctext x='5' y='25' font-size='26' fill='white'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="products.js"></script>
+<script defer src="store.js"></script>
+</head>
+<body>
+<div class="notice">Free shipping from €75 <span>✦</span> 30-day returns</div>
+<header>
+<button class="menu" data-action="menu" aria-label="Menu" data-icon="menu"></button>
+<nav><button data-filter="All">Shop all</button><button data-filter="Clothing">Clothing</button><button data-filter="Footwear">Footwear</button><button data-filter="Accessories">Accessories</button><button data-filter="Sale">Sale</button></nav>
+<a href="./" class="logo">NORTHLINE</a>
+<div class="tools">
+<button data-action="search" aria-label="Search" data-icon="search"></button>
+<button data-filter="Saved" aria-label="Wishlist" data-icon="heart"></button>
+<button data-action="bag" aria-label="Shopping bag" data-icon="bag"></button>
+</div>
+</header>
+<main>
+<section class="hero" aria-label="Seasonal highlights">
+<div class="intro">
+<div aria-live="polite">
+<small id="label">New collection</small>
+<h1>The Winter <i>Edit</i></h1>
+<p id="lead">Soft knits, sculpted outerwear and everyday essentials for the colder months.</p>
+<button class="primary" id="cta" data-filter="All">Shop the collection</button>
+</div>
+<div class="controls">
+<button data-action="prev" data-icon="left" aria-label="Previous slide"></button>
+<button data-action="next" data-icon="right" aria-label="Next slide"></button>
+<span id="number">01</span><div class="track"></div>03
+</div>
+</div>
+<div class="photo">
+<img id="cover" src="assets/5.jpg" alt="Model wearing a blush knit sweater" fetchpriority="high">
+<button id="feature" data-open="1"></button>
+</div>
+</section>
+<section id="shop">
+<div class="heading"><h2>The Collection</h2>
+<select aria-label="Sort products" id="sort"><option value="0">Sort by</option><option value="1">Price: Low to high</option><option value="-1">Price: High to low</option><option value="new">Newest first</option></select></div>
+<div id="tabs"></div>
+<div id="grid" aria-live="polite"></div>
+</section>
+</main>
+<footer><a href="./" class="logo">NORTHLINE</a><button data-action="info">Shipping &amp; returns</button><button data-filter="Saved">Wishlist</button><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="title"><button aria-label="Close" class="close" data-action="close" data-icon="close"></button><div id="panel"></div></dialog>
+<noscript>Enable JavaScript to browse the Northline collection.</noscript>
+</body></html>
